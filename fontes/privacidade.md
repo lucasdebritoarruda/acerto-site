@@ -54,8 +54,8 @@ Não vendemos nem alugamos seus dados. Eles passam apenas pelos serviços que fa
 
 O Acertô! é feito para estudantes do ensino médio e para quem se prepara para o ENEM, o que inclui adolescentes. Por isso:
 
-- O app é destinado a pessoas **a partir de 12 anos**. Não coletamos de propósito dados de crianças com menos de 12 anos. Se soubermos que uma conta é de uma criança, ela será excluída.
-- Para adolescentes (12 a 17 anos), tratamos os dados sempre no seu melhor interesse (LGPD, art. 14): pedimos só o necessário para o app funcionar, sem anúncios, sem rastreamento e sem perfil para publicidade.
+- O app é destinado a pessoas **a partir de 13 anos**. Não coletamos de propósito dados de crianças com menos de 13 anos. Se soubermos que uma conta é de uma criança, ela será excluída.
+- Para adolescentes (13 a 17 anos), tratamos os dados sempre no seu melhor interesse (LGPD, art. 14): pedimos só o necessário para o app funcionar, sem anúncios, sem rastreamento e sem perfil para publicidade.
 - Assinaturas são compradas pela conta Apple. A Apple oferece aos pais e responsáveis controles de compra ("Pedir para Comprar", no Compartilhamento Familiar).
 - Pais e responsáveis podem pedir acesso ou exclusão dos dados de um adolescente pelo e-mail [contato@acertoapp.com.br](mailto:contato@acertoapp.com.br).
 

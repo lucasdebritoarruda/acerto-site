@@ -2,7 +2,7 @@
 
 Estes termos regem o uso do app **Acertô!**, oferecido por **LUCAS DE BRITO ARRUDA LTDA**, CNPJ {CNPJ}, com sede em Porto Alegre, RS (contato: [contato@acertoapp.com.br](mailto:contato@acertoapp.com.br)). Ao usar o app, você concorda com estes termos e com a [Política de privacidade](/privacidade/). Se não concordar, não use o app.
 
-Se você tem entre 12 e 17 anos, use o app com o conhecimento dos seus pais ou responsáveis. O app não é destinado a crianças com menos de 12 anos.
+Se você tem entre 13 e 17 anos, use o app com o conhecimento dos seus pais ou responsáveis. O app não é destinado a crianças com menos de 13 anos.
 
 ## 2. O serviço
 

@@ -7,7 +7,7 @@ import pathlib
 import markdown
 
 CNPJ = "70.062.993/0001-01"
-ATUALIZACAO = "10 de novembro de 2026"
+ATUALIZACAO = "28 de dezembro de 2026"
 EMAIL = "contato@acertoapp.com.br"
 
 RAIZ = pathlib.Path(__file__).resolve().parent
